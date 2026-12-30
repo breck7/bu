@@ -53,7 +53,7 @@ main
   div
    addClass intro-bottom
    Boo them using git clone.
-   span 07 people & counting
+   span 08 people & counting
     addClass tally
  section
   id people
@@ -311,6 +311,42 @@ main
     addClass person-description
    span busteve.breck.lol
     addClass destination
+  a
+   href https://buaaron.breck.lol/
+   data-site buaaron
+   addClass person
+   aria-label Read Aaron Swartz’s writing
+   div
+    addClass person-topline
+    span No. 08
+    span The idealist
+   div
+    addClass portrait
+    img
+     src assets/aaron-hedcut.png
+     alt Stippled ink portrait of Aaron Swartz
+     width 1024
+     height 1024
+     addClass hedcut
+    div
+     addClass sticker
+     aria-hidden true
+     img
+      src assets/thumb-down.svg
+      alt
+      width 29
+      height 29
+     span BOO
+   div
+    addClass person-name
+    h2 Aaron Swartz
+    span ↗
+     addClass arrow
+     aria-hidden true
+   boo aaronsw.com
+    addClass person-description
+   span buaaron.breck.lol
+    addClass destination
 
 footer
  addClass footer
@@ -342,4 +378,5 @@ css
  [data-site="buelon"] .sticker{background:#cbb8e0;transform:rotate(14deg)}
  [data-site="bujohnnyc"] .sticker{background:#a8dcd0;transform:rotate(10deg)}
  [data-site="busteve"] .sticker{background:#f0c987;transform:rotate(-11deg)}
+ [data-site="buaaron"] .sticker{background:#f2b8c6;transform:rotate(7deg)}
  @media(min-width:641px) and (max-width:1100px){.people{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:32px}.person:nth-child(3n+1)::before{display:none}}
